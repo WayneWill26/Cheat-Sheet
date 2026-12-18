@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Coding Cheat Sheet | HTML | Elements And Structure</title>
+        <link rel="stylesheet" href="../Res/reset.css"> 
+        <link rel="stylesheet" href="../Res/style.css">
+    </head>
+
+    <body>
+        
+        <header>
+            
+            <h1>Coding Cheat Sheet : HTML</h1>
+
+            <nav>
+
+                <ul>
+                    <li class="html"><a href="../index.html">Home</a></li>
+                    <li class="html"><a href="./html.html">HTML</a></li>
+                    <li class="active-html"><a href="./elements-and-structure.html">Elements And Structure</a></li>
+                    <li class="html"><a href="./tables.html">Tables</a></li>
+                    <li class="html"><a href="./semantic-html.html">Semantic HTML</a></li>
+                    <li class="html undone"><a href="./forms.html">Forms</a></li>
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+            
+            <h2>Elements And Structure</h2>
+
+            <h3>HTML Elements</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="html-table">Tag</th>
+                        <th scope="col" class="html-table">Name</th>
+                        <th scope="col" class="html-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+
+                    <tr>
+                        <td><code>&lt;!DOCTYPE&gt;</code></td>
+                        <td>Document Type Declaration</td>
+                        <td>Tells the browser which version of HTML the page uses. Not a tag, but required at the top of every HTML5 document.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;html&gt;</code></td>
+                        <td>HTML Element</td>
+                        <td>The root element. All other elements go inside it.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;head&gt;</code></td>
+                        <td>Head Element</td>
+                        <td>Holds metadata about the document (title, links, scripts). Not displayed on the page.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;title&gt;</code></td>
+                        <td>Title Element</td>
+                        <td>Sets the page title shown in the browser tab.</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code>&lt;body&gt;</code></td>
+                        <td>Body Element</td>
+                        <td>Represents the content of an HTML document. 
+                            There can be only one such element in a document.
+                        </td>
+                    </tr>
+
+                   <tr>
+                        <td><code>&lt;h1&gt;-&lt;h6&gt;</code></td>
+                        <td>Heading Elements</td>
+                        <td>Represent six levels of section headings. &lt;h1&gt; is 
+                            the highest section level and &lt;h6&gt; is the lowest.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;div&gt;</code></td>
+                        <td>Division Element</td>
+                        <td>The generic container for flow content. 
+                            It has no effect on the content or layout until styled in 
+                            some way using CSS (e.g., styling is directly applied to it, 
+                            or some kind of layout model like flexbox is applied to its parent 
+                            element).
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;p&gt;</code></td>
+                        <td>Paragraph Element</td>
+                        <td>Represents a paragraph of text.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;span&gt;</code></td>
+                        <td>Span Element</td>
+                        <td>The generic inline container for phrasing content. It has no effect until 
+                            styled with CSS.
+                        </td>
+                    </tr>
+
+                     <tr>
+                        <td><code>&lt;strong&gt;</code></td>
+                        <td>Strong Importance Element</td>
+                        <td>Text of strong importance. Usually shown in bold.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;em&gt;</code></td>
+                        <td>Emphasis Element</td>
+                        <td>Stressed emphasis. Usually shown in italics.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;br&gt;</code></td>
+                        <td>Line Break Element</td>
+                        <td>Produces a line break in text. Empty element.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;ul&gt;</code></td>
+                        <td>Unordered List Element</td>
+                        <td>A list of items with no order, usually shown with bullets.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;ol&gt;</code></td>
+                        <td>Ordered List Element</td>
+                        <td>A list of items in order, usually numbered.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;li&gt;</code></td>
+                        <td>List Item Element</td>
+                        <td>An item inside &lt;ul&gt;, &lt;ol&gt; or &lt;menu&gt;.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;img&gt;</code></td>
+                        <td>Image Element</td>
+                        <td>Embeds an image. Requires src and alt attributes. Empty element.</td>
+                    </tr>
+
+                     <tr>
+                        <td><code>&lt;video&gt;</code></td>
+                        <td>Video Element</td>
+                        <td>Embeds a video player.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;a&gt;</code></td>
+                        <td>Anchor Element</td>
+                        <td>Creates a hyperlink to another page, a file, an email address or a place on the same page.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;link&gt;</code></td>
+                        <td>External Resource Link Element</td>
+                        <td>Links the document to an external resource, most often a CSS stylesheet.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;style&gt;</code></td>
+                        <td>Style Element</td>
+                        <td>Contains internal CSS for the document.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;script&gt;</code></td>
+                        <td>Script Element</td>
+                        <td>Embeds or links to JavaScript code.</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+            <h3>Attributes</h3>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th scope="col" class="html-table">Attribute Name</th>
+                        <th scope="col" class="html-table">HTML Elements Used In</th>
+                        <th scope="col" class="html-table">Description</th>
+                    </tr>
+
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>id</code></td>
+                        <td>global attribute</td>
+                        <td>Often used with CSS to style a specific element. The value of this 
+                            attribute must be unique.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><code>src</code></td>
+                        <td>&lt;img&gt;, &lt;script&gt;, &lt;iframe&gt;, &lt;video&gt;, &lt;audio&gt;, 
+                            &lt;source&gt;, &lt;embed&gt;, &lt;track&gt;</td>
+                        <td>The URL of the resource to embed.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>alt</code></td>
+                        <td>&lt;img&gt;, &lt;area&gt;, &lt;input type="image"&gt;</td>
+                        <td>Alternative text shown if the image cannot load. Also read aloud by screen readers.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>href</code></td>
+                        <td>&lt;a&gt;, &lt;link&gt;, &lt;area&gt;, &lt;base&gt;</td>
+                        <td>The URL or location the link points to.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>target</code></td>
+                        <td>&lt;a&gt;, &lt;form&gt;, &lt;area&gt;, &lt;base&gt;</td>
+                        <td>Where to open the link: _self, _blank, _parent or _top.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>rel</code></td>
+                        <td>&lt;a&gt;, &lt;link&gt;, &lt;area&gt;, &lt;form&gt;</td>
+                        <td>Relationship between the current document and the linked one, e.g. stylesheet, noopener.</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </main>
+    </body>
+    
+</html>

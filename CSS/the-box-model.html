@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Coding Cheat Sheet | CSS | The Box Model</title>
+        <link rel="stylesheet" href="../Res/reset.css"> 
+        <link rel="stylesheet" href="../Res/style.css">
+    </head>
+    
+    <body>
+        
+        <header>
+            
+            <h1>Coding Cheat Sheet : CSS</h1>
+
+            <nav>
+
+                <ul>
+                    <li class="css"><a href="../index.html">Home</a></li>
+                    <li class="css"><a href="./css.html">CSS</a></li>
+                    <li class="css"><a href="./syntax-and-selectors.html">Syntax and Selectors</a></li>
+                    <li class="css"><a href="./visual-rules.html">Visual Rules</a></li>
+                    <li class="active-css"><a href="./the-box-model.html">The Box Model</a></li>
+                    <li class="css"><a href="./displaying-and-positioning.html">Displaying and Positioning</a></li>
+                    <li class="css"><a href="./colors.html">Colors</a></li>
+                    <li class="css"><a href="./typography.html">Typography</a></li>
+                    <li class="css"><a href="./links-and-buttons.html">Links and Buttons</a></li>
+                    <li class="css"><a href="./secondary-navigation.html">Secondary Navigation</a></li>
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+            
+            <h2>The Box Model</h2>
+
+            <h3>CSS Properties</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="css-table">Property</th>
+                        <th scope="col" class="css-table">Name</th>
+                        <th scope="col" class="css-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>width / height</code></td>
+                        <td>Width and Height</td>
+                        <td>Set the size of an element's content box.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>min-width / max-width</code></td>
+                        <td>Min and Max Width</td>
+                        <td>Set the smallest and largest width an element can have.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>min-height / max-height</code></td>
+                        <td>Min and Max Height</td>
+                        <td>Set the smallest and largest height an element can have.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>margin</code></td>
+                        <td>Margin</td>
+                        <td>Space outside an element's border. Shorthand for margin-top, margin-right, margin-bottom and margin-left. Values are separated by spaces, not commas: 1 value (all sides), 2 values (top and bottom, then right and left), 3 values (top, right and left, bottom) or 4 values (top, right, bottom, left).</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>padding</code></td>
+                        <td>Padding</td>
+                        <td>Space between an element's content and its border. Shorthand for padding-top, padding-right, padding-bottom and padding-left. It takes 1 to 4 values separated by spaces, in the same order as margin.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>border</code></td>
+                        <td>Border</td>
+                        <td>Shorthand for border-width, border-style and border-color.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>border-radius</code></td>
+                        <td>Border Radius</td>
+                        <td>Rounds the corners of an element.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>overflow</code></td>
+                        <td>Overflow</td>
+                        <td>Sets what happens when content is too big: visible, hidden, scroll or auto.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>visibility</code></td>
+                        <td>Visibility</td>
+                        <td>Hides an element but keeps its space: visible or hidden.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>box-sizing</code></td>
+                        <td>Box Sizing</td>
+                        <td>border-box includes padding and border in the width and height.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+
+            <h3>CSS Keywords</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="css-table">Keyword</th>
+                        <th scope="col" class="css-table">Used With</th>
+                        <th scope="col" class="css-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>auto</code></td>
+                        <td>width, height, margin, overflow, z-index, ...</td>
+                        <td>The browser calculates the value. With margin: 0 auto it centers a block element.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>none</code></td>
+                        <td>display, border, text-decoration, list-style, transform, ...</td>
+                        <td>Turns the feature off. With display it removes the element from the page.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>visible</code></td>
+                        <td>visibility, overflow</td>
+                        <td>Shows the element or its overflowing content.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>hidden</code></td>
+                        <td>visibility, overflow</td>
+                        <td>Hides the element (still takes space) or clips overflowing content.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>scroll</code></td>
+                        <td>overflow</td>
+                        <td>Always shows scrollbars.</td>
+                    </tr>
+
+                     <tr>
+                        <td><code>clip</code></td>
+                        <td>overflow</td>
+                        <td>Clips overflowing content with no scrolling.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>collapse</code></td>
+                        <td>visibility</td>
+                        <td>Removes a table row or column without changing the table layout. Acts like hidden elsewhere.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>border-box</code></td>
+                        <td>box-sizing, background-clip</td>
+                        <td>Width includes padding and border.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>content-box</code></td>
+                        <td>box-sizing, background-clip</td>
+                        <td>Width includes only the content.</td>
+                    </tr>
+                </tbody>
+                
+            </table>
+
+        </main>
+
+    </body>
+
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Coding Cheat Sheet | CSS | Visual Rules</title>
+        <link rel="stylesheet" href="../Res/reset.css"> 
+        <link rel="stylesheet" href="../Res/style.css">
+    </head>
+    
+    <body>
+        
+        <header>
+            
+            <h1>Coding Cheat Sheet : CSS</h1>
+
+            <nav>
+
+                <ul>
+                    <li class="css"><a href="../index.html">Home</a></li>
+                    <li class="css"><a href="./css.html">CSS</a></li>
+                    <li class="css"><a href="./syntax-and-selectors.html">Syntax and Selectors</a></li>
+                    <li class="active-css"><a href="./visual-rules.html">Visual Rules</a></li>
+                    <li class="css"><a href="./the-box-model.html">The Box Model</a></li>
+                    <li class="css"><a href="./displaying-and-positioning.html">Displaying and Positioning</a></li>
+                    <li class="css"><a href="./colors.html">Colors</a></li>
+                    <li class="css"><a href="./typography.html">Typography</a></li>
+                    <li class="css"><a href="./links-and-buttons.html">Links and Buttons</a></li>
+                    <li class="css"><a href="./secondary-navigation.html">Secondary Navigation</a></li>
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+            
+            <h2>Visual Rules</h2>
+
+            <h3>CSS Properties</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="css-table">Property</th>
+                        <th scope="col" class="css-table">Name</th>
+                        <th scope="col" class="css-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                     <tr>
+                        <td><code>font-family</code></td>
+                        <td>Font Family</td>
+                        <td>Sets the typeface, e.g. "Arial", sans-serif. Provide fallback fonts.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>font-size</code></td>
+                        <td>Font Size</td>
+                        <td>Sets the size of text, e.g. 16px, 1rem, 1.2em.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>font-weight</code></td>
+                        <td>Font Weight</td>
+                        <td>Sets how bold the text is: normal, bold or 100-900.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>text-align</code></td>
+                        <td>Text Alignment</td>
+                        <td>Aligns text horizontally: left, right, center or justify.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>color</code></td>
+                        <td>Text Color</td>
+                        <td>Sets the color of text. Values: named colors, hex, rgb(), hsl().</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>background-color</code></td>
+                        <td>Background Color</td>
+                        <td>Sets the background color.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>opacity</code></td>
+                        <td>Opacity</td>
+                        <td>Sets transparency from 0 (invisible) to 1 (solid).</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>background-image</code></td>
+                        <td>Background Image</td>
+                        <td>Sets one or more background images or gradients.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>background-size</code></td>
+                        <td>Background Size</td>
+                        <td>Sets the size of the background image: cover, contain or lengths.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>background-position</code></td>
+                        <td>Background Position</td>
+                        <td>Sets where the background image starts.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>background-repeat</code></td>
+                        <td>Background Repeat</td>
+                        <td>Sets whether and how the background image repeats.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+
+            <h3>CSS Keywords</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="css-table">Keyword</th>
+                        <th scope="col" class="css-table">Used With</th>
+                        <th scope="col" class="css-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>!important</code></td>
+                        <td>any declaration</td>
+                        <td>Gives a declaration the highest priority. Use rarely.</td>
+                    </tr>
+
+                     <tr>
+                        <td><code>normal</code></td>
+                        <td>font-style, font-weight, letter-spacing, line-height, white-space</td>
+                        <td>The default setting.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>left, right, center, justify</code></td>
+                        <td>text-align, float, background-position</td>
+                        <td>Aligns text or content horizontally (justify spreads lines to full width).</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>start, end</code></td>
+                        <td>text-align, justify-content, align-items</td>
+                        <td>Align to the start or end of the writing direction.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>serif, sans-serif, monospace, cursive, fantasy</code></td>
+                        <td>font-family</td>
+                        <td>Generic font families used as fallbacks.</td>
+                    </tr>
+
+                    
+
+                    <tr>
+                        <td><code>xx-small ... xx-large</code></td>
+                        <td>font-size</td>
+                        <td>Preset font sizes.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>smaller, larger</code></td>
+                        <td>font-size</td>
+                        <td>Size relative to the parent's font size.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>bold, bolder, lighter</code></td>
+                        <td>font-weight</td>
+                        <td>Make text heavier or lighter.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>color name</code></td>
+                        <td>color, background-color</td>
+                        <td>A named color such as red, tomato or navy.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>#0000ff</code> <code>#00f</code></td>
+                        <td>color, background-color</td>
+                        <td>Uses the digits 0-9 and a-f in 6 characters. Each pair of characters is a value from 0 to 255 for red, green or blue. When both characters of every pair match, it can be shortened to 3 characters.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>rgb()</code></td>
+                        <td>color, background-color</td>
+                        <td><code>rgb()</code> takes three values for red, green and blue, each from 0 to 255.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>hsl()</code></td>
+                        <td>color, background-color</td>
+                        <td><code>hsl()</code> takes three values: hue (the color itself, from 0 to 360), then saturation (intensity) and lightness as percentages.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>rgba()</code> <code>hsla()</code></td>
+                        <td>color, background-color</td>
+                        <td>Add a fourth value, alpha, to set transparency: <code>rgba()</code> for RGB colors and <code>hsla()</code> for HSL colors. Alpha goes from 0.0 (fully transparent) to 1.0 (fully opaque).</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>transparent</code></td>
+                        <td>color, background-color</td>
+                        <td>A fully transparent color.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>cover</code></td>
+                        <td>background-size, object-fit</td>
+                        <td>Scales the image to fill the box, cropping if needed.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>contain</code></td>
+                        <td>background-size, object-fit</td>
+                        <td>Scales the image to fit inside the box without cropping.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>repeat, repeat-x, repeat-y, no-repeat</code></td>
+                        <td>background-repeat</td>
+                        <td>Control how a background image tiles.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>scroll, local</code></td>
+                        <td>background-attachment</td>
+                        <td>Background moves with the page or with the element's content.</td>
+                    </tr>
+                    
+
+                </tbody>
+                
+            </table>
+
+        </main>
+
+    </body>
+
+</html>

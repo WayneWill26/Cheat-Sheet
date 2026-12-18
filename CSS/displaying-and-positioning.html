@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Coding Cheat Sheet | CSS | Displaying and Positioning</title>
+        <link rel="stylesheet" href="../Res/reset.css"> 
+        <link rel="stylesheet" href="../Res/style.css">
+    </head>
+    
+    <body>
+        
+        <header>
+            
+            <h1>Coding Cheat Sheet : CSS</h1>
+
+            <nav>
+
+                <ul>
+                    <li class="css"><a href="../index.html">Home</a></li>
+                    <li class="css"><a href="./css.html">CSS</a></li>
+                    <li class="css"><a href="./syntax-and-selectors.html">Syntax and Selectors</a></li>
+                    <li class="css"><a href="./visual-rules.html">Visual Rules</a></li>
+                    <li class="css"><a href="./the-box-model.html">The Box Model</a></li>
+                    <li class="active-css"><a href="./displaying-and-positioning.html">Displaying and Positioning</a></li>
+                    <li class="css"><a href="./colors.html">Colors</a></li>
+                    <li class="css"><a href="./typography.html">Typography</a></li>
+                    <li class="css"><a href="./links-and-buttons.html">Links and Buttons</a></li>
+                    <li class="css"><a href="./secondary-navigation.html">Secondary Navigation</a></li>
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+            
+            <h2>Displaying and Positioning</h2>
+
+            <h3>CSS Properties</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="css-table">Property</th>
+                        <th scope="col" class="css-table">Name</th>
+                        <th scope="col" class="css-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+
+                    <tr>
+                        <td><code>position</code></td>
+                        <td>Position</td>
+                        <td>Sets the positioning method: static, relative, absolute, fixed or sticky.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>display</code></td>
+                        <td>Display</td>
+                        <td>Sets the display type: block, inline, inline-block, flex, grid, none.</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code>top / right / bottom / left</code></td>
+                        <td>Offset Properties</td>
+                        <td>Move a positioned element from its reference edge.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>z-index</code></td>
+                        <td>Z-Index</td>
+                        <td>Sets the stacking order of positioned elements.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>float</code></td>
+                        <td>Float</td>
+                        <td>Floats an element left or right so text wraps around it.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>clear</code></td>
+                        <td>Clear</td>
+                        <td>Stops an element sitting next to floated elements.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+
+            <h3>CSS Keywords</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="css-table">Keyword</th>
+                        <th scope="col" class="css-table">Used With</th>
+                        <th scope="col" class="css-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+
+                    <tr>
+                        <td><code>auto</code></td>
+                        <td>width, height, margin, overflow, z-index, ...</td>
+                        <td>The browser calculates the value. With margin: 0 auto it centers a block element.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>left, right, center, justify</code></td>
+                        <td>text-align, float, background-position</td>
+                        <td>Aligns text or content horizontally (justify spreads lines to full width).</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code>static</code></td>
+                        <td>position</td>
+                        <td>The default. The element follows the normal page flow.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>relative</code></td>
+                        <td>position</td>
+                        <td>Positioned relative to its normal place. Offsets with top, left, etc.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>absolute</code></td>
+                        <td>position</td>
+                        <td>Positioned relative to the nearest positioned ancestor and removed from the flow.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>fixed</code></td>
+                        <td>position</td>
+                        <td>Positioned relative to the viewport and stays in place when scrolling.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>sticky</code></td>
+                        <td>position</td>
+                        <td>Acts as relative until a scroll point, then sticks like fixed.</td>
+                    </tr>
+
+                     <tr>
+                        <td><code>block</code></td>
+                        <td>display</td>
+                        <td>The element starts on a new line and takes the full width available.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>inline</code></td>
+                        <td>display</td>
+                        <td>The element sits in the flow of text and ignores width and height.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>inline-block</code></td>
+                        <td>display</td>
+                        <td>Sits in the flow of text like inline but accepts width and height.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+
+        </main>
+
+    </body>
+
+</html>

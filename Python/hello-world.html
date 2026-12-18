@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Coding Cheat Sheet | Python 3 | Hello World</title>
+        <link rel="stylesheet" href="../Res/reset.css"> 
+        <link rel="stylesheet" href="../Res/style.css">
+    </head>
+
+    <body>
+        
+        <header>
+            
+            <h1>Coding Cheat Sheet : Python 3</h1>
+
+            <nav>
+
+                <ul>
+                    <li class="python"><a href="../index.html">Home</a></li>
+                    <li class="python"><a href="./python.html">Python 3</a></li>
+                    <li class="active-python"><a href="./hello-world.html">Hello World</a></li>
+                    <li class="python"><a href="./control-flow.html">Control Flow</a></li>
+                    <li class="python"><a href="./list.html">List</a></li>
+                    <li class="python"><a href="./loops.html">Loops</a></li>
+                    <li class="python"><a href="./functions.html">Functions</a></li>
+                    <li class="python undone"><a href="./strings.html">Strings</a></li>
+                    <li class="python undone"><a href="./modules.html">Modules</a></li>
+                    <li class="python undone"><a href="./dictionaries.html">Dictionaries</a></li>
+                    <li class="python undone"><a href="./files.html">Files</a></li>
+                    <li class="python undone"><a href="./classes.html">Classes</a></li>
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+            
+            <h2>Hello World</h2>
+
+            <h3>Python Data Types</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="python-table">Symbol</th>
+                        <th scope="col" class="python-table">Type</th>
+                        <th scope="col" class="python-table">Name</th>
+                        <th scope="col" class="python-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>#</code></td>
+                        <td>None</td>
+                        <td>Comments</td>
+                        <td>Python interprets anything after a <code>#</code> as a comment.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>""</code>,<code>''</code> or <code>"""</code></td>
+                        <td><code>str</code></td>
+                        <td>String</td>
+                        <td>Text in single, double or triple quotes. Immutable.</td>
+                    </tr>
+
+                     <tr>
+                         <td><code>42</code></td>
+                        <td><code>int</code></td>
+                        <td>Integer</td>
+                        <td>Whole numbers of any size, e.g. 42.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>3.14</code></td>
+                        <td><code>float</code></td>
+                        <td>Floating Point</td>
+                        <td>Decimal numbers, e.g. 3.14.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+            
+            <h3>Python Built-in Functions</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="python-table">Function</th>
+                        <th scope="col" class="python-table">Name</th>
+                        <th scope="col" class="python-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>print()</code></td>
+                        <td>Print</td>
+                        <td>Displays values on the screen.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>input()</code></td>
+                        <td>Input</td>
+                        <td>Reads a line of text typed by the user and returns a string.</td>
+                    </tr>
+
+                     <tr>
+                        <td><code>int(), float(), str(), bool()</code></td>
+                        <td>Type Conversion</td>
+                        <td>Convert a value to int, float, string or boolean.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+
+            <h3>Python Operators</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="python-table">Operator</th>
+                        <th scope="col" class="python-table">Name</th>
+                        <th scope="col" class="python-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>=</code></td>
+                        <td>Assignment</td>
+                        <td>Assigns a value to a variable.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>+</code></td>
+                        <td>Addition</td>
+                        <td>Adds numbers. Joins strings and lists.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>-</code></td>
+                        <td>Subtraction</td>
+                        <td>Subtracts numbers.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>*</code></td>
+                        <td>Multiplication</td>
+                        <td>Multiplies numbers. Repeats strings and lists.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>/</code></td>
+                        <td>Division</td>
+                        <td>Divides and always returns a float.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>**</code></td>
+                        <td>Exponent</td>
+                        <td>Raises to a power, e.g. 2 ** 3 is 8.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>%</code></td>
+                        <td>Modulo</td>
+                        <td>Returns the remainder of a division.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>+=, -=, *=, /=, //=, %=, **=</code></td>
+                        <td>Augmented Assignment</td>
+                        <td>Do the operation and assign the result, e.g. x += 1.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+
+            <h3>Python Common Exceptions</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="python-table">Exception</th>
+                        <th scope="col" class="python-table">Name</th>
+                        <th scope="col" class="python-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>SyntaxError</code></td>
+                        <td>Syntax Error</td>
+                        <td>The code is not written correctly. Found before running.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>NameError</code></td>
+                        <td>Name Error</td>
+                        <td>A variable or function name is not defined.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>ZeroDivisionError</code></td>
+                        <td>Zero Division Error</td>
+                        <td>Dividing by zero.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>TypeError</code></td>
+                        <td>Type Error</td>
+                        <td>An operation is used on the wrong type, e.g. "a" + 1.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+
+        </main>
+
+    </body>
+    
+</html>

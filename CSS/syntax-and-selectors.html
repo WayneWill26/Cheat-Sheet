@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Coding Cheat Sheet | CSS | Syntax and Selectors</title>
+        <link rel="stylesheet" href="../Res/reset.css"> 
+        <link rel="stylesheet" href="../Res/style.css">
+    </head>
+    
+    <body>
+        
+        <header>
+            
+            <h1>Coding Cheat Sheet : CSS</h1>
+
+            <nav>
+
+                <ul>
+                    <li class="css"><a href="../index.html">Home</a></li>
+                    <li class="css"><a href="./css.html">CSS</a></li>
+                    <li class="active-css"><a href="./syntax-and-selectors.html">Syntax and Selectors</a></li>
+                    <li class="css"><a href="./visual-rules.html">Visual Rules</a></li>
+                    <li class="css"><a href="./the-box-model.html">The Box Model</a></li>
+                    <li class="css"><a href="./displaying-and-positioning.html">Displaying and Positioning</a></li>
+                    <li class="css"><a href="./colors.html">Colors</a></li>
+                    <li class="css"><a href="./typography.html">Typography</a></li>
+                    <li class="css"><a href="./links-and-buttons.html">Links and Buttons</a></li>
+                    <li class="css"><a href="./secondary-navigation.html">Secondary Navigation</a></li>
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+            
+            <h2>Syntax and Selectors</h2>
+
+            <h3>CSS Selectors</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="css-table">Selector</th>
+                        <th scope="col" class="css-table">Name</th>
+                        <th scope="col" class="css-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+
+                    <tr>
+                        <td><code>*</code></td>
+                        <td>Universal Selector</td>
+                        <td>Selects every element on the page.</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code>element</code></td>
+                        <td>Type Selector</td>
+                        <td>Selects all elements of that tag name, e.g. p.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>.class</code></td>
+                        <td>Class Selector</td>
+                        <td>Selects all elements with that class. A class can be reused on many elements.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>#id</code></td>
+                        <td>ID Selector</td>
+                        <td>Selects the one element with that id. The value must be unique.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>[attr]</code></td>
+                        <td>Attribute Selector</td>
+                        <td>Selects elements that have the attribute, e.g. [disabled].</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>[attr="value"]</code></td>
+                        <td>Attribute Value Selector</td>
+                        <td>Selects elements whose attribute equals the value, e.g. [type="text"].</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>[attr*="value"]</code></td>
+                        <td>Attribute Contains Selector</td>
+                        <td>Selects elements whose attribute value contains the given text.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>[attr^="value"]</code></td>
+                        <td>Attribute Starts-With Selector</td>
+                        <td>Selects elements whose attribute value starts with the given text.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>[attr$="value"]</code></td>
+                        <td>Attribute Ends-With Selector</td>
+                        <td>Selects elements whose attribute value ends with the given text.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>A.B</code></td>
+                        <td>Compound Selector</td>
+                        <td>Selects elements that match both A and B, e.g. p.intro.</td>
+                    </tr>
+
+                   <tr>
+                        <td><code>A B</code></td>
+                        <td>Descendant Combinator</td>
+                        <td>Selects B elements anywhere inside A.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>A, B</code></td>
+                        <td>Selector List</td>
+                        <td>Selects all elements matched by A and all matched by B.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>A + B</code></td>
+                        <td>Adjacent Sibling Combinator</td>
+                        <td>Selects the B element immediately after A.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>A ~ B</code></td>
+                        <td>General Sibling Combinator</td>
+                        <td>Selects all B siblings that come after A.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>A &gt; B</code></td>
+                        <td>Child Combinator</td>
+                        <td>Selects B elements that are direct children of A.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&amp;</code></td>
+                        <td>Nesting Selector</td>
+                        <td>Refers to the parent selector inside nested CSS rules.</td>
+                    </tr>
+
+                </tbody>
+                
+            </table>
+
+            <h3>Pseudo-classes and Pseudo-elements</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="css-table">Selector</th>
+                        <th scope="col" class="css-table">Name</th>
+                        <th scope="col" class="css-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                     <tr>
+                        <td><code>:hover</code></td>
+                        <td>Hover Pseudo-class</td>
+                        <td>Applies while the mouse pointer is over the element.</td>
+                    </tr>
+
+                     <tr>
+                        <td><code>:active</code></td>
+                        <td>Active Pseudo-class</td>
+                        <td>Applies while the element is being clicked or pressed.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:focus</code></td>
+                        <td>Focus Pseudo-class</td>
+                        <td>Applies while the element has keyboard focus.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:focus-visible</code></td>
+                        <td>Focus Visible Pseudo-class</td>
+                        <td>Applies focus styles only when the browser decides they are needed (e.g. keyboard use).</td>
+                    </tr>
+
+                   
+                    <tr>
+                        <td><code>:visited</code></td>
+                        <td>Visited Pseudo-class</td>
+                        <td>Selects links the user has already visited.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:link</code></td>
+                        <td>Link Pseudo-class</td>
+                        <td>Selects links that have not been visited.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:first-child</code></td>
+                        <td>First Child Pseudo-class</td>
+                        <td>Selects an element that is the first child of its parent.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:last-child</code></td>
+                        <td>Last Child Pseudo-class</td>
+                        <td>Selects an element that is the last child of its parent.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:nth-child(n)</code></td>
+                        <td>Nth Child Pseudo-class</td>
+                        <td>Selects children by position, e.g. :nth-child(2n) for every even child.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:nth-of-type(n)</code></td>
+                        <td>Nth Of Type Pseudo-class</td>
+                        <td>Selects elements by position among siblings of the same tag.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:only-child</code></td>
+                        <td>Only Child Pseudo-class</td>
+                        <td>Selects an element that is the only child of its parent.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:not(selector)</code></td>
+                        <td>Negation Pseudo-class</td>
+                        <td>Selects elements that do not match the selector.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:is(selectors)</code></td>
+                        <td>Matches-Any Pseudo-class</td>
+                        <td>Selects elements matching any selector in the list. Shortens long selectors.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:where(selectors)</code></td>
+                        <td>Where Pseudo-class</td>
+                        <td>Same as :is() but adds no specificity.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:has(selector)</code></td>
+                        <td>Has Pseudo-class</td>
+                        <td>Selects an element that contains a match for the selector (a "parent selector").</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:root</code></td>
+                        <td>Root Pseudo-class</td>
+                        <td>Selects the document's root element (html). Often used to define CSS variables.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:empty</code></td>
+                        <td>Empty Pseudo-class</td>
+                        <td>Selects elements with no children or text.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:checked</code></td>
+                        <td>Checked Pseudo-class</td>
+                        <td>Selects checked checkboxes, radio buttons and selected options.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:disabled</code></td>
+                        <td>Disabled Pseudo-class</td>
+                        <td>Selects disabled form controls.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:required</code></td>
+                        <td>Required Pseudo-class</td>
+                        <td>Selects form controls that have the required attribute.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>:valid / :invalid</code></td>
+                        <td>Validation Pseudo-classes</td>
+                        <td>Select form controls whose value is valid or invalid.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>::before</code></td>
+                        <td>Before Pseudo-element</td>
+                        <td>Inserts generated content before an element's content. Needs the content property.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>::after</code></td>
+                        <td>After Pseudo-element</td>
+                        <td>Inserts generated content after an element's content. Needs the content property.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>::first-line</code></td>
+                        <td>First Line Pseudo-element</td>
+                        <td>Styles the first line of a block of text.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>::first-letter</code></td>
+                        <td>First Letter Pseudo-element</td>
+                        <td>Styles the first letter of a block of text.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>::placeholder</code></td>
+                        <td>Placeholder Pseudo-element</td>
+                        <td>Styles the placeholder text of an input.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>::selection</code></td>
+                        <td>Selection Pseudo-element</td>
+                        <td>Styles text the user has highlighted.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>::marker</code></td>
+                        <td>Marker Pseudo-element</td>
+                        <td>Styles the bullet or number of a list item.</td>
+                    </tr>
+                </tbody>
+                
+            </table>
+
+        </main>
+
+    </body>
+
+</html>

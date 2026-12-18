@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Coding Cheat Sheet | HTML | Semantic HTML</title>
+        <link rel="stylesheet" href="../Res/reset.css"> 
+        <link rel="stylesheet" href="../Res/style.css">
+    </head>
+
+    <body>
+        
+        <header>
+            
+            <h1>Coding Cheat Sheet : HTML</h1>
+
+            <nav>
+
+                <ul>
+                    <li class="html"><a href="../index.html">Home</a></li>
+                    <li class="html"><a href="./html.html">HTML</a></li>
+                    <li class="html"><a href="./elements-and-structure.html">Elements And Structure</a></li>
+                    <li class="html"><a href="./tables.html">Tables</a></li>
+                    <li class="active-html"><a href="./semantic-html.html">Semantic HTML</a></li>
+                    <li class="html undone"><a href="./forms.html">Forms</a></li>
+                </ul>
+
+
+            </nav>
+
+        </header>
+
+        <main>
+            
+            <h2>Semantic HTML</h2>
+
+            <h3>HTML Elements</h3>
+
+            <table>
+                
+                <thead>
+                    
+                    <tr>
+                        <th scope="col" class="html-table">Tag</th>
+                        <th scope="col" class="html-table">Name</th>
+                        <th scope="col" class="html-table">Description</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+
+                    <tr>
+                        <td><code>&lt;header&gt;</code></td>
+                        <td>Header Element</td>
+                        <td>Introductory content for a page or section, such as a logo or heading.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;nav&gt;</code></td>
+                        <td>Navigation Element</td>
+                        <td>A section containing navigation links.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;main&gt;</code></td>
+                        <td>Main Element</td>
+                        <td>The main content of the page. There should be only one per page.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;section&gt;</code></td>
+                        <td>Section Element</td>
+                        <td>A thematic grouping of content, usually with a heading.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;article&gt;</code></td>
+                        <td>Article Element</td>
+                        <td>Self-contained content that makes sense on its own, such as a blog post.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;aside&gt;</code></td>
+                        <td>Aside Element</td>
+                        <td>Content related to the surrounding content, such as a sidebar.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;footer&gt;</code></td>
+                        <td>Footer Element</td>
+                        <td>Footer for a page or section, such as copyright or contact info.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;figure&gt;</code></td>
+                        <td>Figure Element</td>
+                        <td>Self-contained content such as an image or diagram, usually with a caption.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;figcaption&gt;</code></td>
+                        <td>Figure Caption Element</td>
+                        <td>A caption for a &lt;figure&gt;.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>&lt;audio&gt;</code></td>
+                        <td>Audio Element</td>
+                        <td>Embeds an audio player.</td>
+                    </tr>
+
+
+                     <tr>
+                        <td><code>&lt;video&gt;</code></td>
+                        <td>Video Element</td>
+                        <td>Embeds a video player.</td>
+                    </tr>
+
+                     <tr>
+                        <td><code>&lt;embed&gt;</code></td>
+                        <td>Embed Element</td>
+                        <td>Embeds external content such as a plugin or PDF.</td>
+                    </tr>
+
+
+                </tbody>
+                
+            </table>
+
+            <h3>Attributes</h3>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th scope="col" class="html-table">Attribute Name</th>
+                        <th scope="col" class="html-table">HTML Elements Used In</th>
+                        <th scope="col" class="html-table">Description</th>
+                    </tr>
+
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td><code>type</code></td>
+                        <td>&lt;input&gt;, &lt;button&gt;, &lt;script&gt;, &lt;link&gt;, &lt;source&gt;, &lt;ol&gt;</td>
+                        <td>Sets the kind of element or content, e.g. text, email, submit, text/css, 1, a.</td>
+                    </tr>
+
+                     <tr>
+                        <td><code>controls</code></td>
+                        <td>&lt;video&gt;, &lt;audio&gt;</td>
+                        <td>Shows the playback controls.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>autoplay</code></td>
+                        <td>&lt;video&gt;, &lt;audio&gt;</td>
+                        <td>Starts playing as soon as possible.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>loop</code></td>
+                        <td>&lt;video&gt;, &lt;audio&gt;</td>
+                        <td>Replays the media when it ends.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>muted</code></td>
+                        <td>&lt;video&gt;, &lt;audio&gt;</td>
+                        <td>Starts with the sound off.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>poster</code></td>
+                        <td>&lt;video&gt;</td>
+                        <td>An image shown before the video plays.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>preload</code></td>
+                        <td>&lt;video&gt;, &lt;audio&gt;</td>
+                        <td>Hint for how much of the media to load: none, metadata or auto.</td>
+                    </tr>
+
+                    <tr>
+                        <td><code>loading</code></td>
+                        <td>&lt;img&gt;, &lt;iframe&gt;</td>
+                        <td>Use lazy to delay loading until the element is near the viewport.</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </main>
+
+    </body>
+
+</html>
